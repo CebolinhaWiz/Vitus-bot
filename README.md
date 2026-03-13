@@ -6,7 +6,7 @@
 
 [![Status](https://img.shields.io/badge/Status-Ativo-brightgreen?style=for-the-badge)](https://vitus.kl7z.space/)
 [![Uptime](https://img.shields.io/badge/Uptime-99.9%25-blue?style=for-the-badge)](https://vitus.kl7z.space/)
-[![Guildas Ativas](https://img.shields.io/badge/Guildas%20Ativas-500%2B-purple?style=for-the-badge)]([https://github.com/CebolinhaWiz/site-vitus-t2-mu](https://vitus.kl7z.space/))
+[![Guildas Ativas](https://img.shields.io/badge/Guildas%20Ativas-500%2B-purple?style=for-the-badge)](https://vitus.kl7z.space/)
 
 **Automatize a gestão da sua guilda. Economize tempo. Potencialize seus resultados.**
 
